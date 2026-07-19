@@ -4,12 +4,6 @@ An end-to-end retail sales and accounting automation system built in **Microsoft
 
 ---
 
-# 📷 Dashboard
-
-![Dashboard](images/dashboard.jpg)
-
----
-
 # 📋 Project Overview
 
 This project simulates the accounting workflow of a retail clothing business, starting from sales transactions and ending with financial statements and an executive dashboard.
