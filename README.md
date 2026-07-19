@@ -66,20 +66,6 @@ Interactive Dashboard
 
 ---
 
-# 📷 Financial Statements
-
-## Trial Balance
-
-![Trial Balance](images/trial_balance.jpg)
-
----
-
-## Balance Sheet
-
-![Balance Sheet](images/balance_sheet.jpg)
-
----
-
 # 📁 Repository Contents
 
 ```
